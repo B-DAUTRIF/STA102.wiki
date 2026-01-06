@@ -209,7 +209,7 @@ $$
 #### Coefficient de détermination : 
 
 $$
-R^{2}=\frac{SCE}{SCT}=\frac{\sum^{n}_{i=1}(\hat{y}_{i}-\bar{y})^{2}}{\sum^{n}_{i=1}(y_{i}-\hat{y}_{i})^{2}}
+R^{2}=\frac{SCE}{SCT}=\frac{\sum^{n}_{i=1}(\hat{y}_{i}-\bar{y})^{2}}{\sum^{n}_{i=1}(y_{i}-\bar{y})^{2}}
 $$
 
 Propriétés : 
