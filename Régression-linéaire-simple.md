@@ -22,8 +22,6 @@ $(x_{i} \ ; \ y_{i}) \quad ; \quad i\in [1\ ;\ n]$
 
 $$Y=X\beta+\epsilon$$
 
-Représentation graphique :
-
 L'affichage du nuage de points donne une première impression sur l'existence d'une corrélation entre $X$ et $Y$ :
 
 #### Quantification de la force de la relation linéaire entre $X$ et $Y$ :
