@@ -352,8 +352,7 @@ $$
 Avec $X$ et $\epsilon$ non corrélées :
 
 $$
-V[\ Y\ ]=V\left[\ \rho \frac{\sigma_{Y}}{\sigma_{X}}\left(X-E[\ X \ ]\right)+\epsilon\ \right] \\
-=V\left[\ \rho \frac{\sigma_{Y}}{\sigma_{X}}\left(X-E[\ X \ ]\right) \right]+V\left[\ \epsilon\ \right]=\rho^{2}\frac{\sigma^{2}_{Y}}{\sigma^{2}_{X}}V\left[\ X \right]-V \left[\ E[\ X \ ]\right] +V\left[\ \epsilon\ \right]=\rho^{2}V\left[\ Y \right]+V\left[\ \epsilon\ \right]\\
+V[\ Y\ ]=\rho^{2}\frac{\sigma^{2}_{Y}}{\sigma^{2}_{X}}V\left[\ X \right]-V \left[\ E[\ X \ ]\right] +V\left[\ \epsilon\ \right]=\rho^{2}V\left[\ Y \right]+V\left[\ \epsilon\ \right]\\
 V[\ \epsilon\ ]=(1-\rho^{2}) \ V[\ Y\ ]
 $$
 
