@@ -20,7 +20,7 @@ $(x_{i} \ ; \ y_{i}) \quad ; \quad i\in [1\ ;\ n]$
 
 ### Modèle de régression simple : 
 
-$$Y=X\beta+\epsilon$$
+$$Y=\alpha+X\beta+\epsilon$$
 
 L'affichage du nuage de points donne une première impression sur l'existence d'une corrélation entre $X$ et $Y$ :
 
