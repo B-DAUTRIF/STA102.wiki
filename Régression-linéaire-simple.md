@@ -151,7 +151,7 @@ Propriétés :
 $$b= \frac{\sum_{i=1}^n (x_i-\bar x)(y_i-\bar y)}
        {\sum_{i=1}^n (x_i-\bar x)^2}
   =\sum^{n}_{i=1}\left[\frac{(x_{i}-\bar{x})^{2}}
-  {\Sigma^{n}_{j=1}(x_{j}-\bar{x})^{2}}\right]\frac{(y_{j}-\bar{y})}{(x_{j}-\bar{x})}$$
+  {\Sigma^{n}_{j=1}(x_{j}-\bar{x})^{2}}\right]\frac{(y_{i}-\bar{y})}{(x_{i}-\bar{x})}$$
 
 Cette pente peut être interprétée comme **la moyenne pondérée des pentes des droites passant par le barycentre $(\bar{x}, \bar{y})$ du nuage et chaque point $(x_{i}, y_{i})$ individuellement.**
 
