@@ -188,7 +188,7 @@ $$
 Où :
 
 $$
-=2\sum^{n}_{i=1}(y_{i}-\hat{y}_{i})-2\bar{y}_{i}\sum^{n}_{i=1}(y_{i}-\hat{y}_{i})=2\sum^{n}_{i=1}(y_{i}-\hat{y}_{i})-2\bar{y}_{i}\sum^{n}_{i=1}e_{i}=2\sum^{n}_{i=1}(y_{i}-\hat{y}_{i}) \\
+=2\sum^{n}_{i=1}(y_{i}-\hat{y}_{i})\hat{y}_{i}-2\bar{y}_{i}\sum^{n}_{i=1}(y_{i}-\hat{y}_{i})=2\sum^{n}_{i=1}(y_{i}-\hat{y}_{i})\hat{y}_{i}-2\bar{y}_{i}\sum^{n}_{i=1}e_{i}=2\sum^{n}_{i=1}(y_{i}-\hat{y}_{i})\hat{y}_{i} \\
 =2\sum^{n}_{i=1}e_{i}(a+bx_{i})=2a\sum^{n}_{i=1}e_{i}+b2\sum^{n}_{i=1}e_{i}x_{i}=0
 $$
 
