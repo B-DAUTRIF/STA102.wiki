@@ -176,7 +176,7 @@ Propriétés :
 #### Décomposition de la variation totale :
 
 $$SCT=\sum^{n}_{i=1}(y_{i}-\bar{y}_{i})^{2}=\sum^{n}_{i=1}(y_{i}-\hat{y}_{i}+\hat{y}_{i}-\bar{y}_{i})^{2}= \\ 
-\sum^{n}_{i=1}(y_{i}-\hat{y}_{i})^{2}-2\sum^{n}_{i=1}(y_{i}-\hat{y}_{i})(\hat{y}_{i}-\bar{y}_{i})+\sum^{n}_{i=1}(y_{i}(\hat{y}_{i}-\bar{y}_{i})^{2} \\
+\sum^{n}_{i=1}(y_{i}-\hat{y}_{i})^{2}-2\sum^{n}_{i=1}(y_{i}-\hat{y}_{i})(\hat{y}_{i}-\bar{y}_{i})+\sum^{n}_{i=1}(\hat{y}_{i}-\bar{y}_{i})^{2} \\
 $$
 
 Avec :
@@ -187,10 +187,8 @@ $$
 
 Où :
 
-$$
-=2\sum^{n}_{i=1}(y_{i}-\hat{y}_{i})\hat{y}_{i}-2\bar{y}_{i}\sum^{n}_{i=1}(y_{i}-\hat{y}_{i})=2\sum^{n}_{i=1}(y_{i}-\hat{y}_{i})\hat{y}_{i}-2\bar{y}_{i}\sum^{n}_{i=1}e_{i}=2\sum^{n}_{i=1}(y_{i}-\hat{y}_{i})\hat{y}_{i} \\
-=2\sum^{n}_{i=1}e_{i}(a+bx_{i})=2a\sum^{n}_{i=1}e_{i}+b2\sum^{n}_{i=1}e_{i}x_{i}=0
-$$
+$$=2\sum^{n}_{i=1}(y_{i}-\hat{y}_{i})\hat{y}_{i}-2\bar{y}_{i}\sum^{n}_{i=1}(y_{i}-\hat{y}_{i})=2\sum^{n}_{i=1}(y_{i}-\hat{y}_{i})\hat{y}_{i}-2\bar{y}_{i}\sum^{n}_{i=1}e_{i}=2\sum^{n}_{i=1}(y_{i}-\hat{y}_{i})\hat{y}_{i}$$
+$$=2\sum^{n}_{i=1}e_{i}(a+bx_{i})=2a\sum^{n}_{i=1}e_{i}+b2\sum^{n}_{i=1}e_{i}x_{i}=0$$
 
 $$
 SCT=\sum^{n}_{i=1}(y_{i}-\bar{y}_{i})^{2}=\sum^{n}_{i=1}(y_{i}-\hat{y}_{i})^{2}+\sum^{n}_{i=1}(\hat{y}_{i}-\bar{y}_{i})^{2}
