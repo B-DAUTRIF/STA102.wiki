@@ -278,7 +278,7 @@ Propriétés :
 - $\eta \in [0 \ ; \ 1]$       
 - $\eta = 0 \quad \Rightarrow$ indépendance en moyenne ; $E[\ Y|X \ ]$ est *certainement* constante.
 
-- $\eta = 1 \ \Rightarrow E[V[\ Y|X \ ]]$ et $E[\ Y|X \ ]$ sont *certainement* nulles.         
+- $\eta = 1 \ \Rightarrow E[V[\ Y|X \ ]]$ et $V[\ Y|X \ ]$ sont *certainement* nulles.         
 - $E[\ Y|X \ ]=\alpha+X\beta$ (ex. $(X \space ; \space Y)$ Gaussiens) $\Rightarrow \space \eta_{Y | X}^{2}=\rho_{Y | X}^{2}$
 
 ### Modèle théorique :
