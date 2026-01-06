@@ -775,7 +775,7 @@ Critères de présélection :
 #### Distance de Cook :
 
 $$
-D_{i}=\sum^{n}_{i=1}\frac{(\hat{y}_{i}-\hat{y}_{(-i)j})^{2}}{2\hat{\sigma}^{2}}
+D_{i}=\sum^{n}_{j=1}\frac{(\hat{y}_{j}-\hat{y}_{(-i)j})^{2}}{2\hat{\sigma}^{2}}
 $$
 
 On peut l'écrire différement : 
