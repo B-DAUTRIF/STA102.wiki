@@ -317,7 +317,7 @@ Donc la droite passe par le point $(\bar{X} \ ; \ \bar{Y})$.
 
 On a également : 
 
-$$Y − E[ \ Y \ ] = α + βX + ϵ − [ \ α + βE(X \ ]] = β [ \ X − E(X) \ ] + \epsilon$$
+$$Y − E[ \ Y \ ] = α + βX + ϵ − [ \ α + βE[\space X \space ]] = β [ \ X − E(X) \ ] + \epsilon$$
 $$E[\ (Y-E[\ Y\ ])(X-E[\ X\ ])\ ]=\beta E[\ (X-E[\ X\ ])^{2}\ ]+E[\ \epsilon(X-E[\ X\ ])\ ]$$
 
 Sachant que : 
