@@ -210,7 +210,7 @@ Soit le triangle ($X\beta,\hat{y},y$) :
 $$y=X\beta + \epsilon \ \ \Rightarrow \ \ \lVert y-X\beta\rVert ^{2}=\lVert \epsilon\rVert ^{2}=\epsilon^{T}\epsilon$$
 
 $$Xb + \epsilon=M\epsilon \ \ \Rightarrow \ \ (y-Xb)^{T}(y-Xb)=(M\epsilon)^{T}(M\epsilon)=\epsilon^{T}M^{T}M\epsilon=\epsilon^{T}M\epsilon$$
-$$\lVert Xb + X\beta\rVert ^{2} = \lVert y-M\epsilon -(y-\epsilon)\rVert ^{2}=\lVert (I-M)\epsilon\rVert ^{2}=\lVert H\epsilon\rVert ^{2}=\epsilon^{T}H\epsilon$$
+$$\lVert Xb - X\beta\rVert ^{2} = \lVert y-M\epsilon -(y-\epsilon)\rVert ^{2}=\lVert (I-M)\epsilon\rVert ^{2}=\lVert H\epsilon\rVert ^{2}=\epsilon^{T}H\epsilon$$
 
 D'après le théorème de **Pythagore** :
 
