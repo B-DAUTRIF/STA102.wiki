@@ -309,7 +309,7 @@ Avec $\epsilon$, le résidu aléatoire tel que :
 - $\epsilon \sim \mathcal{N}(0 \ ; \ \sigma^{2}) \quad \Leftrightarrow \quad Y_{i} \sim \mathcal{N}(\alpha+\beta x_{i} \ ; \ \sigma^{2})$ 
 
 
-#### Régression linéaire : 
+### Régression linéaire : 
 
 $$E[\ Y|X \ ]=\alpha+X\beta \ \ \Longrightarrow \ \ Y= \alpha+X\beta + \epsilon$$
 
