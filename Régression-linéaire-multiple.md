@@ -194,7 +194,7 @@ $$SCE=\Sigma_{i=1}^{n}(\hat{y}_{i}-\bar{y})^{2}=\lVert\hat{y}-\bar{y}\rVert^{2}$
 
 On retrouve donc, grâce au **théorème de Pythagore**, la décomposition de la somme des carrés totale, entre somme des carrés expliqués et résiduels :
 
-$$\lVerty-\bar{y}\rVert^{2}=\lVerty-\hat{y}\rVert^{2}+\lVert\hat{y}-\bar{y}\rVert^{2} \ \Longrightarrow \ SCT=SCR+SCE$$
+$$\lVert y-\bar{y}\rVert^{2}=\lVert y-\hat{y}\rVert^{2}+\lVert\hat{y}-\bar{y}\rVert^{2} \ \Longrightarrow \ SCT=SCR+SCE$$
 
 Lien avec le coefficient de **corrélation linéaire**. 
 
