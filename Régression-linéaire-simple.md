@@ -339,6 +339,9 @@ $$Cov(X \ ; \ Y)=\beta \ V[\ X\ ] + Cov(\epsilon \ ; \ X)$$
 Alors même que $\epsilon$ n'est pas corrélée à $X$, soit $Cov(\epsilon \ ; \ X)=0$ et donc : 
 
 $$Cov(X \ ; \ Y)=\beta \ V[\ X\ ]$$
+
+On retrouve le coefficient de régression $b$ :
+
 $$\beta= \frac{Cov(X \ ; \ Y)}{ V[\ X\ ]}$$
 
 Egalement : $\rho=\frac{Cov(X \ ; \ Y)}{\sigma_{X}\sigma_{Y}} \ \Rightarrow \ Cov(X \ ; \ Y) = \rho \sigma_{X}\sigma_{Y}$
