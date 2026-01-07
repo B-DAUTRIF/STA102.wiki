@@ -110,7 +110,7 @@ Parmi tous les estimateurs linéaires non biaisés de β, b est l’estimateur d
 
 ## Matrices caractéristiques :
 
-- **Hat-matrice (H) :**
+### **Hat-matrice (H) :**
 
 $$\hat{y}=X\beta=X(X^{T}X)^{-1}X^{T}y=Hy$$
 $$H=X(X^{T}X)^{-1}X^{T}$$
@@ -123,7 +123,7 @@ Propriétés :
 - $Rang(H)=Rang(X)=P+1$      
 - $h_{ii}=x_{i}(X^{T}X)^{-1}x_{i}^{T}$, est le **levier** de l'observation $i$.
 
-- **matrice M :**
+### **matrice M :**
 
 $$e=y-\hat{y}=y-Hy=(I-H)y$$
 $$M=(I-H)=I-(X^{T}X)^{-1}X^{T}$$      
@@ -137,7 +137,7 @@ Propriétés :
 - $M$ est orthogonale à $H$.      
 - $Rang(M)=Trace(M)=n-p-1$      
 
-### Espérance et Variance de $(y-X\beta)$
+## Espérance et Variance de $(y-X\beta)$
 
 $$e=My=M(X\beta+\epsilon)=(I-X(X^{T}X)^{-1}X^{T})X\beta+M\epsilon=M\epsilon$$
 $$\Rightarrow E[\ y-X\beta\ ]=E[\ M\epsilon\ ]=ME[\ \epsilon\ ]=0$$
