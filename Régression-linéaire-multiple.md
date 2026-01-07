@@ -126,7 +126,7 @@ Propriétés :
 ### **matrice M :**
 
 $$e=y-\hat{y}=y-Hy=(I-H)y$$
-$$M=(I-H)=I-(X^{T}X)^{-1}X^{T}$$      
+$$M=(I-H)=I-X(X^{T}X)^{-1}X^{T}$$      
 
 On note : $e=My$
 
