@@ -4,9 +4,7 @@ Ce script est destiné à un usage personnel. J'essaie au maximum qu'il puisse �
 
 Un éventuel lecteur intéressé par ce document est invité à laisser suggestions et remarques (par le biais de GitHub).
 
-### Modèle général :
-
-Le **modèle général** de la régression linéaire peut s'écrire de la façon suivante : 
+### Modèle général de la régression linéaire multiple :
 
 $$y_{i}=\beta_{0}+\Sigma_{j=1}^{p} \ \beta_{j} \ x_{ij} + \epsilon_{i}$$
 
