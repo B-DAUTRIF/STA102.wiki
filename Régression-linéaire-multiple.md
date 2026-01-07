@@ -60,9 +60,9 @@ $\Rightarrow \ b \sim \mathcal{N}(\beta,\sigma^{2}(X^{T}X)^{-1})$
 
 Méthode des moindres carrés :
 
-$$Min((y-X\beta)^{T}(y-X\beta))$$
+On cherche la quantité : $Min((y-X\beta)^{T}(y-X\beta))$
 
-Alors :
+Donc :
 
 $$(y-X\beta)^{T}(y-X\beta)=(y^{T}-\beta^{T}X^{T})(y-X\beta)=y^{T}y-\beta^{T}X^{T}y-y^{T}X\beta+\beta^{T}X^{T}X\beta$$      
 
@@ -70,11 +70,11 @@ $(\beta^{T}X^{T}y=y^{T}X\beta)$ est un **scalaire**, on peut donc écrire :
 
 $$y^{T}y-\beta^{T}X^{T}y-y^{T}X\beta+\beta^{T}X^{T}X\beta=y^{T}y-2\beta^{T}X^{T}y+\beta^{T}X^{T}X\beta$$
 
-Dérivation de $(y-X\beta)^{T}(y-X\beta)$ par $\beta$:      
+Dérivation par $\beta$:      
 
 $$\frac{\partial(y^{T}y-2\beta^{T}X^{T}y+\beta^{T}X^{T}X\beta)}{\partial\beta}=2X^{T}y-2X^{T}X\beta=2X^{T}(y-X\beta)$$
 
-Recherche d'un extrêmum :      
+Recherche d'extrêmum :      
 
 $$\Rightarrow 2X^{T}y-2X^{T}X\beta=0$$ 
 $$X^{T}y-X^{T}X\beta=0$$
