@@ -303,7 +303,8 @@ $$Y = E[ \ Y |X \ ] + \epsilon$$
 Avec $\epsilon$, le résidu aléatoire tel que : 
 
 - $E[\ \epsilon \ ]=0$ (conséquence de $E(Y ) = E [E(Y |X)]$)      
-- $\epsilon \perp \{X \ ; \ E [Y |X] \}$       
+- $\epsilon \perp X           
+- $\epsilon \perp E [Y |X]       
 - $V[\ \epsilon\ ]=V[\ Y-E[\ Y|X\ ] \ ]=(1-\eta^{2}_{Y|X})V[\ Y\ ]$
 - $\epsilon \sim \mathcal{N}(0 \ ; \ \sigma^{2}) \quad \Leftrightarrow \quad Y_{i} \sim \mathcal{N}(\alpha+\beta x_{i} \ ; \ \sigma^{2})$ 
 
