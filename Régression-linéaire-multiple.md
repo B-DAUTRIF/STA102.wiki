@@ -188,7 +188,7 @@ $$\frac{B_{j}-\beta_{j}}{\hat{\sigma}[\ (X^{T}X)^{-1/2}\ ]_{(j+1,j+1)}}\sim \mat
 
 Soit le triangle $\bar{y} y \hat{y}$, rectangle en $\hat{y}$ :
 
-$$SCT=\Sigma_{i=1}^{n}(y_{i}-\bar{y})^{2}=\lVert y-\bar{y}\r Vert^{2}$$
+$$SCT=\Sigma_{i=1}^{n}(y_{i}-\bar{y})^{2}=\lVert y-\bar{y}\rVert ^{2}$$
 $$SCR=\Sigma_{i=1}^{n}(y_{i}-\hat{y}_{i})^{2}=||y-X\beta||^{2}=||y-\hat{y}||^{2}$$
 $$SCE=\Sigma_{i=1}^{n}(\hat{y}_{i}-\bar{y})^{2}=||\hat{y}-\bar{y}||^{2}$$
 
