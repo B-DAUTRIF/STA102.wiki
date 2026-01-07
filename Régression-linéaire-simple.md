@@ -317,11 +317,14 @@ On a :
 
 $$E[\ Y \ ] = E [E(Y |X)] \ \ \Longrightarrow \ \ E[\ Y \ ] = E[\ α + βX \ ] = α + βE[\ X \ ]$$
 
-Donc la droite passe par le point $(\bar{X} \ ; \ \bar{Y})$. 
-
-On a également : 
+On retouve également l'équation de la droite de régression : 
 
 $$Y − E[ \ Y \ ] = α + βX + ϵ − [ \ α + βE[\space X \space ]] = β [ \ X − E(X) \ ] + \epsilon$$
+
+$$Y = E[ \ Y \ ] + β [ \ X − E(X) \ ] + \epsilon$$
+
+Cette droite passe par le point $(\bar{X} \ ; \ \bar{Y})$. 
+
 $$E[\ (Y-E[\ Y\ ])(X-E[\ X\ ])\ ]=\beta E[\ (X-E[\ X\ ])^{2}\ ]+E[\ \epsilon(X-E[\ X\ ])\ ]$$
 
 Sachant que : 
