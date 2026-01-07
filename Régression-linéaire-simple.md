@@ -317,7 +317,7 @@ On a :
 
 $$E[\ Y \ ] = E [E(Y |X)] \ \ \Longrightarrow \ \ E[\ Y \ ] = E[\ α + βX \ ] = α + βE[\ X \ ]$$
 
-On retouve également l'équation de la droite de régression : 
+On retouve l'équation de la droite de régression : 
 
 $$Y − E[ \ Y \ ] = α + βX + ϵ − [ \ α + βE[\space X \space ]] = β [ \ X − E(X) \ ] + \epsilon$$
 
