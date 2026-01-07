@@ -196,7 +196,7 @@ On retrouve donc, grâce au **théorème de Pythagore**, la décomposition de la
 
 $$\lVert y-\bar{y}\rVert^{2}=\lVert y-\hat{y}\rVert^{2}+\lVert\hat{y}-\bar{y}\rVert^{2} \ \Longrightarrow \ SCT=SCR+SCE$$
 
-Lien avec le coefficient de **corrélation linéaire**. 
+### Lien avec le coefficient de **corrélation linéaire**. 
 
 Soit $\eta$ l'angle formé par $(y- \bar{y})$ et $(\hat{y}-\bar{y})$ :
 
