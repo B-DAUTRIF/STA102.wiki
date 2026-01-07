@@ -241,7 +241,7 @@ $$
 - $b=r\frac{S_{Y}}{S_{X}}$       
 - $r=\frac{S_{XY}}{S_{X}S_{Y}}$      
 
-$$\Rightarrow \ S_{Y|X}=S_{Y}^{2}-2r\frac{S_{Y}}{S_{X}}rS_{X}S_{Y}+r^{2}S_{Y}^{2}=(1-r^{2})S_{Y}^{2}$$
+$$\Rightarrow=S_{Y|X}=S_{Y}^{2}-2r\frac{S_{Y}}{S_{X}}S_{XY}+r^{2}S_{Y}^{2}=S_{Y|X}=S_{Y}^{2}-2r\frac{S_{Y}}{S_{X}}rS_{X}S_{Y}+r^{2}S_{Y}^{2}=(1-r^{2})S_{Y}^{2}$$
 
 ### Coefficient de corrélation linéaire : 
 
