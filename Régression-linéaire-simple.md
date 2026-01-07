@@ -230,7 +230,8 @@ $$
 Propriétés : 
 
 - $E[e_{i}]=0$       
-- La **variance empirique** des $e_{i}$ avec : 
+
+Avec : 
 
 $$S_{Y|X}^{2}=\frac{1}{n}\sum^{n}_{i=1}e_{i}^{2}=\frac{1}{n}\left[ \sum^{n}_{i=1}(y_{i}-\bar{y})^{2}-2b\sum_{i=1}^{n}(x_{i}-\bar{x})(y_{i}-\bar{y})+b^{2}\sum_{i=1}^{n}(x_{i}-\bar{x})^{2}\right] \\
 =S_{Y}^{2}-2bS_{XY}+b^{2}S_{X}^{2}
@@ -241,7 +242,9 @@ $$
 - $b=r\frac{S_{Y}}{S_{X}}$       
 - $r=\frac{S_{XY}}{S_{X}S_{Y}}$      
 
-$$\Rightarrow=S_{Y|X}=S_{Y}^{2}-2r\frac{S_{Y}}{S_{X}}S_{XY}+r^{2}S_{Y}^{2}=S_{Y}^{2}-2r\frac{S_{Y}}{S_{X}}rS_{X}S_{Y}+r^{2}S_{Y}^{2}=(1-r^{2})S_{Y}^{2}$$
+$$\Rightarrow S_{Y|X}=S_{Y}^{2}-2r\frac{S_{Y}}{S_{X}}S_{XY}+r^{2}S_{Y}^{2}=S_{Y}^{2}-2r\frac{S_{Y}}{S_{X}}rS_{X}S_{Y}+r^{2}S_{Y}^{2}=(1-r^{2})S_{Y}^{2}$$
+
+**Rappel :** le coefficient de corrélation informe sur la part de la variance de $Y$ expliquée. Il est donc logique du point de vue du modèle de retrouver son complémentaire comme la part imputable à l'erreur. 
 
 ### Coefficient de corrélation linéaire : 
 
