@@ -10,8 +10,6 @@ $$y_{i}=\beta_{0}+\Sigma_{j=1}^{p} \ \beta_{j} \ x_{ij} + \epsilon_{i}$$
 
 ### Ecriture matricielle :
 
-D'un point de vue matriciel le modèle peut s'écrire de la façon suivante :
-
 $$\mathcal{y}=X\beta +\epsilon$$
 
 Avec :
