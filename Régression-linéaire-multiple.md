@@ -189,32 +189,32 @@ $$\frac{B_{j}-\beta_{j}}{\hat{\sigma}[\ (X^{T}X)^{-1/2}\ ]_{(j+1,j+1)}}\sim \mat
 Soit le triangle $\bar{y} y \hat{y}$, rectangle en $\hat{y}$ :
 
 $$SCT=\Sigma_{i=1}^{n}(y_{i}-\bar{y})^{2}=\lVert y-\bar{y}\rVert ^{2}$$
-$$SCR=\Sigma_{i=1}^{n}(y_{i}-\hat{y}_{i})^{2}=||y-X\beta||^{2}=||y-\hat{y}||^{2}$$
-$$SCE=\Sigma_{i=1}^{n}(\hat{y}_{i}-\bar{y})^{2}=||\hat{y}-\bar{y}||^{2}$$
+$$SCR=\Sigma_{i=1}^{n}(y_{i}-\hat{y}_{i})^{2}=\lVert y-X\beta\rVert^{2}=\lVert y-\hat{y}\rVert^{2}$$
+$$SCE=\Sigma_{i=1}^{n}(\hat{y}_{i}-\bar{y})^{2}=\lVert\hat{y}-\bar{y}\rVert^{2}$$
 
 On retrouve donc, grâce au **théorème de Pythagore**, la décomposition de la somme des carrés totale, entre somme des carrés expliqués et résiduels :
 
-$$||y-\bar{y}||^{2}=||y-\hat{y}||^{2}+||\hat{y}-\bar{y}||^{2} \ \Longrightarrow \ SCT=SCR+SCE$$
+$$\lVerty-\bar{y}\rVert^{2}=\lVerty-\hat{y}\rVert^{2}+\lVert\hat{y}-\bar{y}\rVert^{2} \ \Longrightarrow \ SCT=SCR+SCE$$
 
 Lien avec le coefficient de **corrélation linéaire**. 
 
 Soit $\eta$ l'angle formé par $(y- \bar{y})$ et $(\hat{y}-\bar{y})$ :
 
-$$R^{2}=\frac{SCE}{SCT}=\frac{||\hat{y}-\bar{y}||^{2}}{||y-\bar{y}||^{2}}=Cos^{2}(\eta)$$
-$$R=Cos(\eta)=\frac{||\hat{y}-\bar{y}||}{||y-\bar{y}||}$$
+$$R^{2}=\frac{SCE}{SCT}=\frac{\lVert\hat{y}-\bar{y}\rVert^{2}}{\lVert y-\bar{y}\rVert^{2}}=Cos^{2}(\eta)$$
+$$R=Cos(\eta)=\frac{\lVert\hat{y}-\bar{y}\rVert}{\lVert y-\bar{y}\rVert}$$
 
 ### Lois des sommes de carrés :
 
 Soit le triangle ($X\beta,\hat{y},y$) :
 
-$$y=X\beta + \epsilon \ \ \Rightarrow \ \ ||y-X\beta||^{2}=||\epsilon||^{2}=\epsilon^{T}\epsilon$$
+$$y=X\beta + \epsilon \ \ \Rightarrow \ \ \lVert y-X\beta\rVert ^{2}=\lVert \epsilon\rVert ^{2}=\epsilon^{T}\epsilon$$
 
 $$Xb + \epsilon=M\epsilon \ \ \Rightarrow \ \ (y-Xb)^{T}(y-Xb)=(M\epsilon)^{T}(M\epsilon)=\epsilon^{T}M^{T}M\epsilon=\epsilon^{T}M\epsilon$$
-$$||Xb + X\beta||^{2} = ||y-M\epsilon -(y-\epsilon)||^{2}=||(I-M)\epsilon||^{2}=||H\epsilon||^{2}=\epsilon^{T}H\epsilon$$
+$$\lVert Xb + X\beta\rVert ^{2} = \lVert y-M\epsilon -(y-\epsilon)\rVert ^{2}=\lVert (I-M)\epsilon\rVert ^{2}=\lVert H\epsilon\rVert ^{2}=\epsilon^{T}H\epsilon$$
 
 D'après le théorème de **Pythagore** :
 
-$$||y-X\beta||^{2}=||y-Xb||^{2}+||Xb-X\beta||^{2}$$
+$$\lVert y-X\beta\rVert ^{2}=\lVert y-Xb\rVert ^{2}+\lVert Xb-X\beta\rVert ^{2}$$
 $$\Rightarrow \ \epsilon^{T}\epsilon=\epsilon^{T}M\epsilon+\epsilon^{T}H\epsilon$$
 
 Et comme :       
@@ -230,8 +230,8 @@ $$SCR\sim\chi^{2}_{(n-p-1)}$$
 
 On s'intéresse d'abord au triangle $(\bar{y},0,y)$, rectangle en $\bar{y}$ :
 
-$$||y||^{2}=||\bar{y}||^{2}+||\bar{y}-y||^{2}$$
-$$\Rightarrow \ ||y||^{2}=||\bar{y}||^{2}+SCT$$
+$$\lVert y\rVert ^{2}=\lVert \bar{y}\rVert^{2}+\lVert \bar{y}-y\rVert ^{2}$$
+$$\Rightarrow \ \lVert y\rVert^{2}=\lVert \bar{y}\rVert^{2}+SCT$$
 
 Soit l'**opérateur de projection orthogonale** sur le vecteur $1$, tel que : 
 
@@ -243,20 +243,20 @@ Propriétés :
 
 Donc : 
 
-$$||\bar{y}||^{2}=y^{T}\left(\frac{11^{T}}{n}\right)\left(\frac{11^{T}}{n}\right)y=y^{T}\left(\frac{11^{T}}{n}\right)y$$
+$$\lVert\bar{y}\rVert^{2}=y^{T}\left(\frac{11^{T}}{n}\right)\left(\frac{11^{T}}{n}\right)y=y^{T}\left(\frac{11^{T}}{n}\right)y$$
 
 Et :
 
 $$y-\bar{y}=y^{T}-\left(\frac{11^{T}}{n}\right)^{T}\left(\frac{11^{T}}{n}\right)y=\left(I-\frac{11^{T}}{n}\right)y$$
-$$\Rightarrow \ ||y-\bar{y}||^{2}=y^{T}\left(I-\frac{11^{T}}{n}\right)^{T}\left(I-\frac{11^{T}}{n}\right)y=y^{T}\left(I-\frac{11^{T}}{n}\right)y$$
+$$\Rightarrow \ \lVert y-\bar{y}\rVert^{2}=y^{T}\left(I-\frac{11^{T}}{n}\right)^{T}\left(I-\frac{11^{T}}{n}\right)y=y^{T}\left(I-\frac{11^{T}}{n}\right)y$$
 
 **Rappel :** $\hat{y}=Hy$
 
-$$SCE=||\hat{y}-\bar{y}||^{2}=||Hy-\frac{11^{T}}{n}y||^{2}=||\left(H-\frac{11^{T}}{n}\right)y||^{2}=y^{T}\left(H-\frac{11^{T}}{n}\right)y$$
+$$SCE=\lVert\hat{y}-\bar{y}\rVert^{2}=\lVert Hy-\frac{11^{T}}{n}y\rVert^{2}=\lVert\left(H-\frac{11^{T}}{n}\right)y\rVert^{2}=y^{T}\left(H-\frac{11^{T}}{n}\right)y$$
 
 Donc :
 
-$$||y||^{2}=||\bar{y}||^{2}+||y-\bar{y}||^{2}=y^{T}\left(\frac{11^{T}}{n}\right)Y+y^{T}\left(I-\frac{11^{T}}{n}\right)Y$$
+$$\lVert y\rVert^{2}=\lVert\bar{y}\rVert^{2}+\lVert y-\bar{y}\rVert^{2}=y^{T}\left(\frac{11^{T}}{n}\right)Y+y^{T}\left(I-\frac{11^{T}}{n}\right)Y$$
 
 Enfin :
 
