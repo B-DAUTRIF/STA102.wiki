@@ -244,7 +244,7 @@ $$
 
 $$\Rightarrow S_{Y|X}=S_{Y}^{2}-2r\frac{S_{Y}}{S_{X}}S_{XY}+r^{2}S_{Y}^{2}=S_{Y}^{2}-2r\frac{S_{Y}}{S_{X}}rS_{X}S_{Y}+r^{2}S_{Y}^{2}=(1-r^{2})S_{Y}^{2}$$
 
-**Rappel :** le coefficient de corrélation informe sur la part de la variance de $Y$ expliquée. Il est donc logique du point de vue du modèle de retrouver son complémentaire comme la part imputable à l'erreur. 
+**Remarque :** Le coefficient de corrélation informe sur la part de la variance de $Y$ expliquée. Il est donc logique de ce vue de retrouver son complémentaire comme la part imputable à l'erreur. 
 
 ### Coefficient de corrélation linéaire : 
 
