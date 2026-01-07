@@ -313,7 +313,7 @@ Avec $\epsilon$, le résidu aléatoire tel que :
 
 $$E[\ Y|X \ ]=\alpha+X\beta \ \ \Longrightarrow \ \ Y= \alpha+X\beta + \epsilon$$
 
-Egalement : 
+On a : 
 
 $$E[\ Y \ ] = E [E(Y |X)] \ \ \Longrightarrow \ \ E[\ Y \ ] = E[\ α + βX \ ] = α + βE[\ X \ ]$$
 
