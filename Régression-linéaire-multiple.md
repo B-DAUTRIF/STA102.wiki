@@ -155,10 +155,6 @@ Propriétés :
 - $Rang(M)=Trace(M)=n-p-1$      
 - $m_{ij} = \delta_{ij} - h_{ij}$               
 
-**Rappel :** 
-
-- $h_{i}=\frac{1}{n}+\frac{(x_{i}-\bar{x})^{2}}{\sum_{i=1}^{n}(x_{i}-\bar{x})^{2}}$
-
 ## Espérance et Variance de $(y-X\beta)$
 
 $$e=My=M(X\beta+\epsilon)=(I-X(X^{T}X)^{-1}X^{T})X\beta+M\epsilon=M\epsilon$$
