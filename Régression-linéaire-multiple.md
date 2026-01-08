@@ -130,7 +130,8 @@ $$M=(I-H)=I-X(X^{T}X)^{-1}X^{T}$$
 
 On note : $e=My$
 
-Propriétés :      
+Propriétés :   
+- $H_{n\times n}$                  
 - $M^{T}=M$      
 - $M^{2}=M$      
 - $M$ est une matrice de projection orthogonale.      
