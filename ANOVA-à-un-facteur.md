@@ -89,7 +89,7 @@ Remarque : ce modèle **peut être considéré comme un model de régression lin
 Forme  matricielle : 
 
 $$
-Y =
+Y :
 \begin{pmatrix}
 Y_{11} \\ 
 \vdots \\ 
@@ -103,7 +103,7 @@ Y_{k1} \\
 Y_{k n_k}
 \end{pmatrix}_{n\times 1}
 \quad = \quad
-X =
+X :
 \begin{pmatrix}
 1 & 0 & 0 & \cdots & 0 \\
 \vdots & \vdots & \vdots &        & \vdots \\
@@ -117,7 +117,7 @@ X =
 0 & 0 & 0 & \cdots & 1
 \end{pmatrix}_{n\times k}
 \quad \times \quad
-\beta =
+\beta :
 \begin{pmatrix}
 \mu_1 \\ 
 \mu_2 \\ 
@@ -125,7 +125,7 @@ X =
 \mu_k
 \end{pmatrix}_{k\times 1}
 \quad + \quad
-\varepsilon =
+\varepsilon :
 \begin{pmatrix}
 \varepsilon_{11} \\ 
 \vdots \\ 
