@@ -143,7 +143,7 @@ $$
 
 **Rappel :** 
 
-- $ $h_{i}=\frac{1}{n}$+\frac{x_{i}-\bar{x})^{2}}{\sum_{i=1}^{n}(x_{i}-\bar{x})^{2}} 
+- $h_{i}=\frac{1}{n}+\frac{x_{i}-\bar{x})^{2}}{\sum_{i=1}^{n}(x_{i}-\bar{x})^{2}}$
 
 $$e=y-\hat{y}=y-Hy=(I-H)y$$
 $$M=(I-H)=I-X(X^{T}X)^{-1}X^{T}$$      
