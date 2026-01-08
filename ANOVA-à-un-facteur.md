@@ -114,7 +114,7 @@ X :
 \vdots &        &        & \ddots & \vdots \\
 0 & 0 & 0 & \cdots & 1 \\
 \vdots & \vdots & \vdots &        & \vdots \\
-0 & 0 & 0 & \cdots & 1
+0 & 0 & 1 & \cdots & 0
 \end{pmatrix}_{n\times k}
 \quad \times \quad
 \beta :
