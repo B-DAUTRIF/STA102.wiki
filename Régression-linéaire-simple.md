@@ -160,10 +160,6 @@ Cette pente peut être interprétée comme **la moyenne pondérée des pentes de
 $$h_{i}=\frac{1}{n}+\frac{(x_{i}-\bar{x})^{2}}
   {\Sigma^{n}_{i=1}(x_{i}-\bar{x})^{2}}$$
 
-$
-h_i = \frac{1}{n} + \frac{(x_i - \bar x)^2}{\sum_{j=1}^n (x_j - \bar x)^2}
-$
-
 Propriétés : 
 
 - $h_{i}\in[\frac{1}{n}\ ;\ 1]$       
