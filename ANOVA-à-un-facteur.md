@@ -201,7 +201,7 @@ Y=X\beta+\epsilon
 $$
 
 $$
-Y =
+Y :
 \begin{pmatrix}
 Y_{11} \\ 
 \vdots \\ 
@@ -213,9 +213,9 @@ Y_{2 n_2} \\
 Y_{k1} \\ 
 \vdots \\ 
 Y_{k n_k}
-\end{pmatrix}
-\quad
-X =
+\end{pmatrix}_{n\times 1}
+\quad = \quad
+X :
 \begin{pmatrix}
 1 & 1 & 0 & 0 & \cdots & 0 \\
 \vdots & \vdots & \vdots & \vdots &        & \vdots \\
@@ -227,17 +227,17 @@ X =
 1 & 0 & 0 & 0 & \cdots & 1 \\
 \vdots & \vdots & \vdots & \vdots &        & \vdots \\
 1 & 0 & 0 & 0 & \cdots & 1
-\end{pmatrix}
-\quad
-\beta =
+\end{pmatrix}_{n\times (k+1)}
+\quad \times \quad
+\beta :
 \begin{pmatrix}
 \mu \\ 
 \alpha_1 \\ 
 \alpha_2 \\ 
 \vdots \\ 
 \alpha_k
-\end{pmatrix}
-\quad
+\end{pmatrix}_{(k+1)\times 1}
+\quad + \quad
 \varepsilon =
 \begin{pmatrix}
 \varepsilon_{11} \\ 
@@ -250,7 +250,7 @@ X =
 \varepsilon_{k1} \\ 
 \vdots \\ 
 \varepsilon_{k n_k}
-\end{pmatrix}
+\end{pmatrix}_{n\times 1}
 $$
 
 #### Estimation par la méthode des moindres carrés : 
