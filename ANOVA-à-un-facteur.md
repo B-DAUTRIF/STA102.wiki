@@ -238,7 +238,7 @@ X :
 \alpha_k
 \end{pmatrix}_{(k+1)\times 1}
 \quad + \quad
-\varepsilon =
+\varepsilon :
 \begin{pmatrix}
 \varepsilon_{11} \\ 
 \vdots \\ 
