@@ -153,6 +153,7 @@ Propriétés :
 - $M$ est une matrice de projection orthogonale.      
 - $M$ est orthogonale à $H$.      
 - $Rang(M)=Trace(M)=n-p-1$      
+- $m_{ij} = \delta_{ij} - h_{ij}$               
 
 ## Espérance et Variance de $(y-X\beta)$
 
