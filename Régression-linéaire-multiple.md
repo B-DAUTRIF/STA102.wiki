@@ -123,6 +123,14 @@ Parmi tous les estimateurs linéaires non biaisés de β, b est l’estimateur d
 $$\hat{y}=X\beta=X(X^{T}X)^{-1}X^{T}y=Hy$$
 $$H=X(X^{T}X)^{-1}X^{T}$$
 
+Propriétés :       
+- matrice de projection dans $\mathbb{R^n}$ sur le sous-espace engendré par les vecteurs représentant les variables explicatives.      
+- $H_{n\times n}$      
+- $H^{T}=H$ (symétrie)      
+- $H^{2}=H$ (idempotence)     
+- $Rang(H)=Rang(X)=P+1$      
+- $h_{ii}=x_{i}(X^{T}X)^{-1}x_{i}^{T}$, est le **levier** de l'observation $i$.
+
 $$
 H =
 \begin{pmatrix}
@@ -132,14 +140,6 @@ h_{21} & h_{22} & \cdots & h_{2n} \\
 h_{n1} & h_{n2} & \cdots & h_{nn}
 \end{pmatrix}
 $$
-
-Propriétés :       
-- matrice de projection dans $\mathbb{R^n}$ sur le sous-espace engendré par les vecteurs représentant les variables explicatives.      
-- $H_{n\times n}$      
-- $H^{T}=H$ (symétrie)      
-- $H^{2}=H$ (idempotence)     
-- $Rang(H)=Rang(X)=P+1$      
-- $h_{ii}=x_{i}(X^{T}X)^{-1}x_{i}^{T}$, est le **levier** de l'observation $i$.
 
 ### **matrice M :**
 
