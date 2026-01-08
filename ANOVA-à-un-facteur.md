@@ -222,7 +222,7 @@ X :
 1 & 1 & 0 & 0 & \cdots & 0 \\
 1 & 0 & 1 & 0 & \cdots & 0 \\
 \vdots & \vdots & \vdots & \vdots &        & \vdots \\
-0 & 0 & 0 & 0 & \cdots & 1 \\
+1 & 0 & 0 & 0 & \cdots & 1 \\
 \vdots & \vdots & \vdots & \vdots &        & \vdots \\
 1 & 0 & 0 & 0 & \cdots & 1 \\
 \vdots & \vdots & \vdots & \vdots &        & \vdots \\
