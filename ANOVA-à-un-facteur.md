@@ -224,7 +224,7 @@ X :
 \vdots & \vdots & \vdots & \vdots &        & \vdots \\
 1 & 0 & 0 & 0 & \cdots & 1 \\
 \vdots & \vdots & \vdots & \vdots &        & \vdots \\
-1 & 0 & 0 & 0 & \cdots & 1 \\
+1 & 0 & 0 & 1 & \cdots & 0 \\
 \vdots & \vdots & \vdots & \vdots &        & \vdots \\
 1 & 0 & 0 & 0 & \cdots & 1
 \end{pmatrix}_{n\times (k+1)}
