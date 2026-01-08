@@ -118,7 +118,7 @@ Parmi tous les estimateurs linéaires non biaisés de β, b est l’estimateur d
 
 - $(X^\top X)^{-1}_{p \times p}$
 
-- $H_{n \times n} = X_{n \times p} (X^{T} X)_{p \times p}^{-1} X_{p \times n}^{T}$
+- $H_{n\times n}=X_{n\times p}(X^{T} X)_{p \times p}X_{p\times n}$
 
 $$\hat{y}=X\beta=X(X^{T}X)^{-1}X^{T}y=Hy$$
 $$H=X(X^{T}X)^{-1}X^{T}$$
