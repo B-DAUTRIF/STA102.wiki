@@ -432,7 +432,9 @@ SCR=t(Epsilon) %*% H %*% Epsilon
 
 #### ACP de $(X^{T}X)^{-1}$ :
 
-- *Condition Index* (*Condition Number*) : racine du rapport entre la plus grande et la plus petite des composantes'(ou valeur propre)  dans $(X^{T}X)^{-1}$
+- *Condition Index* (*Condition Number*) : racine du rapport entre la plus grande et la plus petite des composantes (ou valeur propre)  dans $(X^{T}X)^{-1}$
+
+- $>30$ : variable problématique.
 
 - *Proportion of Variation* : indique la proportion de variation expliquée par composantes principales. On évite les fortes proportions (valeurs propres avec un *condition index* élevé).
 
