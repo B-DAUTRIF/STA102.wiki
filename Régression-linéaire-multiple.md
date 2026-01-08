@@ -136,7 +136,7 @@ h_{11} & h_{12} & \cdots & h_{1n} \\
 h_{21} & h_{22} & \cdots & h_{2n} \\
 \vdots & \vdots & \ddots & \vdots \\
 h_{n1} & h_{n2} & \cdots & h_{nn}
-\end{pmatrix}
+\end{pmatrix}_{n\times n}
 $$
 
 ### **matrice M :**
