@@ -141,7 +141,8 @@ $$
 
 ### **matrice M :**
 
-**Rappel :**$h_{i}=\frac{1}{n}+\frac{(x_{i}-\bar{x})^{2}}{\Sigma^{n}_{i=1}(x_{i}-\bar{x})^{2}}$
+**Rappel :** 
+- $h_{i}=\frac{1}{n}+\frac{(x_{i}-\bar{x})^{2}}{\Sigma^{n}_{i=1}(x_{i}-\bar{x})^{2}}$
 
 $$e=y-\hat{y}=y-Hy=(I-H)y$$
 $$M=(I-H)=I-X(X^{T}X)^{-1}X^{T}$$      
