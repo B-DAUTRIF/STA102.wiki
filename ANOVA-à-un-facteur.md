@@ -101,8 +101,8 @@ Y_{2 n_2} \\
 Y_{k1} \\ 
 \vdots \\ 
 Y_{k n_k}
-\end{pmatrix}
-\quad
+\end{pmatrix}_{n\times 1}
+\quad = \quad
 X =
 \begin{pmatrix}
 1 & 0 & 0 & \cdots & 0 \\
@@ -115,16 +115,16 @@ X =
 0 & 0 & 0 & \cdots & 1 \\
 \vdots & \vdots & \vdots &        & \vdots \\
 0 & 0 & 0 & \cdots & 1
-\end{pmatrix}
-\quad
+\end{pmatrix}_{n\times k}
+\quad \times \quad
 \beta =
 \begin{pmatrix}
 \mu_1 \\ 
 \mu_2 \\ 
 \vdots \\ 
 \mu_k
-\end{pmatrix}
-\quad
+\end{pmatrix}_{k\times 1}
+\quad + \quad
 \varepsilon =
 \begin{pmatrix}
 \varepsilon_{11} \\ 
@@ -137,7 +137,7 @@ X =
 \varepsilon_{k1} \\ 
 \vdots \\ 
 \varepsilon_{k n_k}
-\end{pmatrix}
+\end{pmatrix}_{n\timess 1}
 $$
 
 #### Estimation par la méthode des moindres carrés : 
