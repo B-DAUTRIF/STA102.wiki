@@ -137,7 +137,7 @@ X :
 \varepsilon_{k1} \\ 
 \vdots \\ 
 \varepsilon_{k n_k}
-\end{pmatrix}_{n\timess 1}
+\end{pmatrix}_{n\times 1}
 $$
 
 #### Estimation par la méthode des moindres carrés : 
