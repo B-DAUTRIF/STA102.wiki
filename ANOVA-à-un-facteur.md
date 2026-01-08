@@ -32,7 +32,7 @@ Avec : $\mu_{i}$ la **moyenne théorique** (ou **effet**) de la variable à expl
 
 #### Modèle 2 :
 
-On décompose $\mu$ afin de mettre en évidence un éventuel effet global des effets marginaux :
+On décompose $\mu$ afin de mettre en évidence un effet global des effets marginaux :
 
 $$\mu_{i}=\mu + \alpha_{i} \quad ; \quad i\in[1,...,k]$$
 
