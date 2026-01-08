@@ -365,7 +365,9 @@ Rappel :
 
 $$R^{2}=\frac{SCE}{SCT}$$
 
-#### $CP$ de Mallows : mesure le **biais** introduit par un modèle imbriqué sous-spécifié. Un modèle imbriqué satisfaisant devrait avoir un $Cp$ égal au **nombre de ses
+### $CP$ de Mallows : 
+
+mesure le **biais** introduit par un modèle imbriqué sous-spécifié. Un modèle imbriqué satisfaisant devrait avoir un $Cp$ égal au **nombre de ses
 
 **paramètres**. 
 
@@ -376,7 +378,9 @@ Remarques :
 - le *Cp* de Mallows ne peut pas être utilisé sur le modèle complet (def. $Cp=p$)
 - dans le cadre d'un modèle **Gaussien**, le *Cp* est équivalent au critères d'Akaike (*AIC*)
 
-#### Predicted Residual Sum Squares (*PRESS*) : pertinent dans une optique **prédictive** (LOOCV : Leave One Out Cross-Validation).
+### Predicted Residual Sum Squares (*PRESS*) : 
+
+pertinent dans une optique **prédictive** (LOOCV : Leave One Out Cross-Validation).
 
 $$PRESS=\Sigma^{n}_{i=1}(y-\hat{y}_{(-i)})^{2}$$
 
