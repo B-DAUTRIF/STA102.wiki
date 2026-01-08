@@ -141,10 +141,6 @@ $$
 
 ### **matrice M :**
 
-**Rappel :** 
-
-- $h_{i}=\frac{1}{n}+\frac{(x_{i}-\bar{x})^{2}}{\sum_{i=1}^{n}(x_{i}-\bar{x})^{2}}$
-
 $$e=y-\hat{y}=y-Hy=(I-H)y$$
 $$M=(I-H)=I-X(X^{T}X)^{-1}X^{T}$$      
 
@@ -158,6 +154,10 @@ Propriétés :
 - $M$ est orthogonale à $H$.      
 - $Rang(M)=Trace(M)=n-p-1$      
 - $m_{ij} = \delta_{ij} - h_{ij}$               
+
+**Rappel :** 
+
+- $h_{i}=\frac{1}{n}+\frac{(x_{i}-\bar{x})^{2}}{\sum_{i=1}^{n}(x_{i}-\bar{x})^{2}}$
 
 ## Espérance et Variance de $(y-X\beta)$
 
