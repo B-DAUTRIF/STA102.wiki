@@ -112,8 +112,32 @@ Parmi tous les estimateurs linéaires non biaisés de β, b est l’estimateur d
 
 ### **Hat-matrice (H) :**
 
+**Rappels :**
+
+$$
+X_{n \times p},
+$$
+
+$$
+(X^\top X)^{-1}_{p \times p},
+$$
+
+$$
+H_{n \times n} = X_{n \times p} (X^\top X)^{-1}_{p \times p} X^\top_{p \times n}
+$$
+
 $$\hat{y}=X\beta=X(X^{T}X)^{-1}X^{T}y=Hy$$
 $$H=X(X^{T}X)^{-1}X^{T}$$
+
+$$
+H =
+\begin{pmatrix}
+h_{11} & h_{12} & \cdots & h_{1n} \\
+h_{21} & h_{22} & \cdots & h_{2n} \\
+\vdots & \vdots & \ddots & \vdots \\
+h_{n1} & h_{n2} & \cdots & h_{nn}
+\end{pmatrix}
+$$
 
 Propriétés :       
 - matrice de projection dans $\mathbb{R^n}$ sur le sous-espace engendré par les vecteurs représentant les variables explicatives.      
