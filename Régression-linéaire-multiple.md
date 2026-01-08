@@ -21,7 +21,7 @@ y_1 \\
 y_2 \\
 \vdots \\
 y_n
-\end{pmatrix}
+\end{pmatrix}_{n\times 1}
 \quad
 X=
 \begin{pmatrix}
@@ -29,7 +29,7 @@ X=
 1 & x_{21} & \cdots & x_{2p} \\
 \vdots & \vdots &        & \vdots \\
 1 & x_{n1} & \cdots & x_{np}
-\end{pmatrix}
+\end{pmatrix}_{n\times p}
 \quad
 \beta=
 \begin{pmatrix}
@@ -37,7 +37,7 @@ X=
 \beta_1 \\
 \vdots \\
 \beta_p
-\end{pmatrix}
+\end{pmatrix}_{p\times 1}
 \quad
 \varepsilon=
 \begin{pmatrix}
@@ -45,7 +45,7 @@ X=
 \varepsilon_2 \\
 \vdots \\
 \varepsilon_n
-\end{pmatrix}
+\end{pmatrix}_{n\times 1}
 $$
 
 Propriétés :
