@@ -142,6 +142,7 @@ $$
 ### **matrice M :**
 
 **Rappel :** 
+
 - $h_{i}=\frac{1}{n}+\frac{(x_{i}-\bar{x})^{2}}{\sum^{n}_{i=1}(x_{i}-\bar{x})^{2}}$
 
 $$e=y-\hat{y}=y-Hy=(I-H)y$$
