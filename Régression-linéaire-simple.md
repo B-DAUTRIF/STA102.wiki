@@ -477,7 +477,7 @@ $$
 
 $$\frac{\partial ln(L)}{\partial \beta}=\frac{1}{\sigma^{2}}\sum^{n}_{i=1}(Y_{i}x_{i}-\alpha x_{i}-\beta x_{i}^{2})$$
 
-$$\frac{\partial ln(L)}{\partial \sigma^{2}}=-\frac{n}{2\sigma^{2}}-\frac{1}{2\sigma^{4}}\sum^{n}_{i=1}(Y_{i}x_{i}-\alpha x_{i}-\beta x_{i}^{2})
+$$\frac{\partial ln(L)}{\partial \sigma^{2}}=-\frac{n}{2\sigma^{2}}-\frac{1}{2\sigma^{4}}\sum^{n}_{i=1}(Y_{i}-\alpha-\beta)^{2}
 $$
 
 Donc :
