@@ -127,9 +127,7 @@ $$
 On fais le lien avec le coefficient de corrélation : 
 
 $$r = \frac{s_{XY}}{s_X s_Y} \quad \Longrightarrow \quad s_{XY} = r \times s_X s_Y$$
-$$\Longrightarrow \quad \frac{s_{XY}}{s_X^{2}} = r \times \frac{s_Y}{s_X}$$ 
-$$\Longrightarrow \quad b= r \frac{s_Y}{s_X}$$
-
+$$\Longrightarrow \quad \frac{s_{XY}}{s_X^{2}} = \frac{s_{XY}}{s_Y s_X} \times \frac{s_Y}{s_X} = r \times \frac{s_Y}{s_X}$$ 
 $$\Rightarrow \ b=\frac{\Sigma^{n}_{i=1}x_{i}y_{i} -  n\bar{x}\bar{y}} {\sum_{i=1}^n x_{i}^{2}-n\bar x^{2}}=\frac{S_{XY}}{S_{X}}=r\frac{s_Y}{s_X}$$
 
 #### Equation de la droite des moindres carrés :
