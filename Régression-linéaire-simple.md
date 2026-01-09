@@ -375,13 +375,13 @@ $$\rho^{2}=\eta^{2}_{Y|X}$$
 
 **ATTENTION :** il est important de se souvenir que dans le cas d'une régression linéaire, le vecteur d'observations $X$ est **contrôlée par l'expérimentateur**. 
 
-Les résultats obtenus jusqu'ici s'appliquent aussi dans ce cas.
+Les résultats obtenus jusqu'ici s'appliquent aussi dans ce cas :
 
 $$
-\forall i : Y_{i}=\alpha + \beta x_{i} +\epsilon_{i}
+\forall i : \quad Y_{i}=\alpha + \beta x_{i} +\epsilon_{i}
 $$
 
-On parle de **modèle linéaire** et non de régression linéaire. 
+Remarque : On parle alors de **modèle linéaire** et non de régression linéaire. 
 
 Propriétés de la variable aléatoire $\epsilon$ :
 
