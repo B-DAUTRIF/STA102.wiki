@@ -126,12 +126,10 @@ $$
 
 On fais le lien avec le coefficient de corrélation : 
 
-$$
-r = \frac{s_{XY}}{s_X s_Y} \ \Longrightarrow \ 
-s_{XY} = r \times s_X s_Y \ \Longrightarrow$$
-$$b=\frac{s_{XY}}{s_X^{2}} = r \times \frac{s_X s_Y}{s_X} \ \Longrightarrow \ 
-\frac{s_{XY}}{s_X^{2}} = r \frac{s_Y}{s_X}
-$$
+$$r = \frac{s_{XY}}{s_X s_Y} \ \Longrightarrow \ 
+s_{XY} = r \times s_X s_Y$$
+$$\Longrightarrow \space \frac{s_{XY}}{s_X^{2}} = r \times \frac{s_X s_Y}{s_X} \ \Longrightarrow \ 
+\frac{s_{XY}}{s_X^{2}} = r \frac{s_Y}{s_X}$$
 
 $$\Rightarrow \ b=\frac{\Sigma^{n}_{i=1}x_{i}y_{i} -  n\bar{x}\bar{y}} {\sum_{i=1}^n x_{i}^{2}-n\bar x^{2}}=\frac{S_{XY}}{S_{X}}=r\frac{s_Y}{s_X}$$
 
