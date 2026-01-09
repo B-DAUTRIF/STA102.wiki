@@ -367,7 +367,7 @@ $$\Rightarrow \quad E[\space\epsilon\space]=(1-\rho^{2}) \ V[\ Y\ ]$$
 
 Or on a vu que : $V[\ \epsilon\ ]=(1-\eta^{2}_{Y|X}) \ V[\ Y\ ]$
 
-Donc : 
+Donc, dans le cas d'une régression linéaire : 
 
 $$\rho^{2}=\eta^{2}_{Y|X}$$  
 
