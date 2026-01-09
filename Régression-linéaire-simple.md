@@ -129,7 +129,7 @@ On fais le lien avec le coefficient de corrélation :
 $$
 r = \frac{s_{XY}}{s_X s_Y} \ \Longrightarrow \ 
 s_{XY} = r \times s_X s_Y \ \Longrightarrow \
-\frac{s_{XY}}{s_X} = r \times \frac{s_X s_Y}{s_X} \ \Longrightarrow \ 
+\frac{s_{XY}}{s_X^{2}} = r \times \frac{s_X s_Y}{s_X} \ \Longrightarrow \ 
 \frac{s_{XY}}{s_X} = r \frac{s_Y}{s_X}
 $$
 
