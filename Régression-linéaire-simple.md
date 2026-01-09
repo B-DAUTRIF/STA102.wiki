@@ -477,14 +477,14 @@ $$
 
 $$\frac{\partial ln(L)}{\partial \beta}=\frac{1}{\sigma^{2}}\sum^{n}_{i=1}(Y_{i}x_{i}-\alpha x_{i}-\beta x_{i}^{2})$$
 
-$$\frac{\partial ln(L)}{\partial \sigma^{2}}=-\frac{n}{2\sigma^{2}}-\frac{1}{2\sigma^{4}}\sum^{n}_{i=1}(Y_{i}-\alpha-\beta)^{2}
+$$\frac{\partial ln(L)}{\partial \sigma^{2}}=-\frac{n}{2\sigma^{2}}-\frac{1}{2\sigma^{4}}\sum^{n}_{i=1}(Y_{i}-\alpha-\beta x_{i})^{2}
 $$
 
 Donc :
 
 $$\sum^{n}_{i=1}(Y_{i}-\alpha-\beta x_{i}) = 0 \quad \Rightarrow \quad A=\bar{Y}-B\bar{X} $$
 $$\sum^{n}_{i=1}(Y_{i}x_{i}-\alpha x_{i}-\beta x_{i}^{2}) = 0 \quad \Rightarrow \quad B= \frac{\sum^{n}_{i=1} (Y_{i}-\bar{Y})(x_{i}-\bar{x})}{\sum^{n}_{i=1}(x_{i}-\bar{x})^{2}} $$
-$$-\frac{n}{2\sigma^{2}}-\frac{1}{2\sigma^{4}}\sum^{n}_{i=1}(Y_{i}x_{i}-\alpha x_{i}-\beta x_{i}^{2}) = 0 \quad \Rightarrow \quad S^{2}_{n}=\frac{1}{n}\sum^{n}_{i=1}(Y_{i}-\alpha-\beta x_{i})^{2} $$
+$$-\frac{n}{2\sigma^{2}}-\frac{1}{2\sigma^{4}}\sum^{n}_{i=1}(Y_{i}-\alpha-\beta x_{i})^{2} = 0 \quad \Rightarrow \quad S^{2}_{n}=\frac{1}{n}\sum^{n}_{i=1}(Y_{i}-\alpha-\beta x_{i})^{2} $$
 
 Remarque : 
 
