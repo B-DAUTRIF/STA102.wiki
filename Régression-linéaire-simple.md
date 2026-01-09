@@ -357,7 +357,7 @@ Avec $X$ et $\epsilon$ non corrélées :
 
 $$V[\ Y\ ]=\rho^{2}\frac{\sigma^{2}_{Y}}{\sigma^{2}_{X}}V\left[\ X \right]+V\left[\ \epsilon\ \right]=\rho^{2}V\left[\ Y \right]+V\left[\ \epsilon\ \right]$$
 
-$$\Rightarrow \quad E[\space\epsilon\space]=(1-\rho^{2}) \ V[\ Y\ ]$$
+$$\Rightarrow \quad V[\space\epsilon\space]=(1-\rho^{2}) \ V[\ Y\ ]$$
 
 Or on a vu que : $V[\ \epsilon\ ]=(1-\eta^{2}_{Y|X}) \ V[\ Y\ ]$
 
